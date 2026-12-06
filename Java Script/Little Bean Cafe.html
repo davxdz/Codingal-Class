@@ -11,30 +11,36 @@
     <style>
         /* Custom Green Theme for Buttons */
         .btn-primary {
-            background-color: #2e6f40 !important;
-            border-color: #2e6f40 !important;
-            color: #ffffff !important;
+            background-color: #2e6f40;
+            border-color: #2e6f40;
+            color: #ffffff;
         }
 
         .btn-primary:hover,
         .btn-primary:focus,
         .btn-primary:active {
-            background-color: #235430 !important;
-            border-color: #235430 !important;
+            background-color: #235430;
+            border-color: #235430;
         }
 
         .btn-outline-primary {
-            color: #2e6f40 !important;
-            border-color: #2e6f40 !important;
-            background-color: transparent !important;
+            color: #2e6f40;
+            border-color: #2e6f40;
+            background-color: transparent;
         }
 
         .btn-outline-primary:hover,
         .btn-outline-primary:focus,
         .btn-outline-primary:active {
-            background-color: #2e6f40 !important;
-            border-color: #2e6f40 !important;
-            color: #ffffff !important;
+            background-color: #2e6f40;
+            border-color: #2e6f40;
+            color: #ffffff;
+        }
+
+        /* Keep top nav links horizontal with spacing */
+        .navbar-nav.flex-row .nav-link {
+            padding-right: 0.75rem;
+            padding-left: 0.75rem;
         }
     </style>
 </head>
@@ -42,20 +48,15 @@
 <body>
 
     <!-- Navbar -->
-    <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
+    <nav id="nav" class="navbar navbar-light fixed-top">
         <div class="container">
             <a class="navbar-brand" href="#home">Little Bean Cafe</a>
-            <button class="navbar-toggler" data-toggle="collapse" data-target="#links" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="links">
-                <ul class="navbar-nav ml-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">Our Story</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Visit Us</a></li>
-                </ul>
-            </div>
+            <ul class="navbar-nav flex-row ml-auto align-items-center">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">Our Story</a></li>
+                <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Visit Us</a></li>
+            </ul>
         </div>
     </nav>
 
@@ -166,10 +167,11 @@
                 </div>
             </div>
         </section>
+    </main>
 
     <!-- Footer -->
     <footer class="py-4 text-center">
-        &copy; <span id="year"></span> Little Bean Cafe. Freshly brewed daily.
+        <span id="year"></span> Little Bean Cafe. Freshly brewed daily.
     </footer>
 
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
