@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number RNG</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background: khaki;
+            color: darkolivegreen;
+            text-align: center;
+        }
+
+        .container {
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+
+        #num {
+            font-size: 220px;
+            cursor: pointer;
+            display: inline-block;
+            text-shadow: 0px 0px 15px darkolivegreen;
+        }
+
+        #num:hover {
+            transform: scale(1.1);
+        }
+
+        .shake {
+            animation: bounce 0.2s infinite;
+        }
+
+        @keyframes bounce {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Number RNG</h1>
+
+        <p>Click the Number to Roll it!</p>
+
+        <div id="num"></div>
+    </div>
+
+    <script>
+        var numbers = [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+        ];
+
+        var num = document.getElementById("num");
+        var timer;
+
+        // Change the number 
+        function changenum() {
+            var random = Math.floor(Math.random() * 10);
+            num.innerHTML = numbers[random];
+        }
+        function rollnum() {
+            clearInterval(timer);
+
+            num.classList.add("shake");
+
+            timer = setInterval(changenum, 100); // runs every 100ms to show random number faces
+
+            setTimeout(function () { // runs only once
+
+                clearInterval(timer); // stop the random number faces
+
+                num.classList.remove("shake");
+
+                changenum(); // Final random number 
+            }, 1500);
+        }
+
+        // Roll when the number is clicked
+        num.onclick = rollnum;
+
+        // Show a random number when the page loads
+        changenum();
+    </script>
+</body>
+
+</html>
