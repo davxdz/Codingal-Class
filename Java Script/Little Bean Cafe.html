@@ -8,6 +8,35 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
     <link rel="stylesheet" href="frame.css">
+    <style>
+        /* Custom Green Theme for Buttons */
+        .btn-primary {
+            background-color: #2e6f40 !important;
+            border-color: #2e6f40 !important;
+            color: #ffffff !important;
+        }
+
+        .btn-primary:hover,
+        .btn-primary:focus,
+        .btn-primary:active {
+            background-color: #235430 !important;
+            border-color: #235430 !important;
+        }
+
+        .btn-outline-primary {
+            color: #2e6f40 !important;
+            border-color: #2e6f40 !important;
+            background-color: transparent !important;
+        }
+
+        .btn-outline-primary:hover,
+        .btn-outline-primary:focus,
+        .btn-outline-primary:active {
+            background-color: #2e6f40 !important;
+            border-color: #2e6f40 !important;
+            color: #ffffff !important;
+        }
+    </style>
 </head>
 
 <body>
@@ -24,7 +53,6 @@
                     <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="#about">Our Story</a></li>
                     <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#specials">Specials</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Visit Us</a></li>
                 </ul>
             </div>
@@ -53,7 +81,7 @@
             </div>
         </header>
 
-        <!-- About Section -->
+        <!-- About / Our Story Section -->
         <section id="about" class="py-5">
             <div class="container">
                 <div class="row rule pt-4">
@@ -71,9 +99,73 @@
             </div>
         </section>
 
-        <!-- Add #menu, #specials, and #contact sections here -->
+        <!-- Menu Cards Section (Customized from Project Cards) -->
+        <section id="menu" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Menu</p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-4">Freshly brewed & baked favorites</h2>
+                        <div class="row">
+                            <!-- Card 1 -->
+                            <div class="col-md-6 mb-5 project hot">
+                                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80"
+                                    class="img-fluid rounded mb-3" alt="Creamy House Velvet Latte with heart latte art"
+                                    loading="lazy" />
+                                <p class="label mb-1">Hot Coffee &middot; ₱135</p>
+                                <h5>House Velvet Latte</h5>
+                                <p>
+                                    Signature Roast: Double espresso shot steamed with silky milk and a touch of
+                                    Madagascar
+                                    vanilla bean. Smooth, rich, and comforting.
+                                </p>
+                            </div>
 
-    </main>
+                            <!-- Card 2 -->
+                            <div class="col-md-6 mb-5 project cold">
+                                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80"
+                                    class="img-fluid rounded mb-3"
+                                    alt="Chilled Honey Cinnamon Iced Latte in a tall glass" loading="lazy" />
+                                <p class="label mb-1">Iced Special &middot; ₱150</p>
+                                <h5>Honey Cinnamon Iced Latte</h5>
+                                <p>
+                                    Barista Pick: Bold espresso shaken over ice with wildflower honey, cold milk, and a
+                                    dusting of warm cinnamon. Sweet without being heavy.
+                                </p>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="col-md-6 mb-5 project pastry">
+                                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80"
+                                    class="img-fluid rounded mb-3"
+                                    alt="Golden flaky butter croissants fresh out of the oven" loading="lazy" />
+                                <p class="label mb-1">Bakery &middot; ₱110</p>
+                                <h5>Flaky Butter Croissant</h5>
+                                <p>
+                                    Baked at 6 AM: Crisp, golden honeycomb layers made with cultured butter. Warmed to
+                                    order and pairs best with a hot cup of coffee.
+                                </p>
+                            </div>
+
+                            <!-- Card 4 -->
+                            <div class="col-md-6 mb-5 project cold">
+                                <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80"
+                                    class="img-fluid rounded mb-3"
+                                    alt="Vibrant green Iced Matcha Latte layered over milk" loading="lazy" />
+                                <p class="label mb-1">Tea &middot; ₱155</p>
+                                <h5>Ceremonial Iced Matcha</h5>
+                                <p>
+                                    Non-Coffee Favorite: Stone-ground green tea whisked to order and poured over chilled
+                                    milk. Earthy, smooth, and refreshing.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
     <!-- Footer -->
     <footer class="py-4 text-center">
