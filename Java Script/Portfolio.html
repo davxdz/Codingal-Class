@@ -24,6 +24,7 @@
                         <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
                         <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                         <li class="nav-item"><a class="nav-link" href="#contact">Contacts</a></li>
+                        <li class="nav-item"><button id="themeBtn" class="theme-btn ml-lg-3">Dark</button></li>
                     </ul>
                 </div>
             </div>
@@ -103,7 +104,13 @@
                             <div class="col-md-3 mb-3"><p class="label">Projects</p></div>
                             <div class="col-md-9">
                                 <h2 class="mb-4">Things I have built</h2>
-                                <div class="row">
+                                <div id="filters" class="mb-4">
+                                    <button class="active" onclick="filterProjects('all',this)">All</button>
+                                    <button onclick="filterProjects('scratch', this)">Scratch</button>
+                                    <button onclick="filterProjects('appinventor', this)">App Inventor</button>
+                                    <button onclick="filterProjects('web', this)">Web</button>
+                                </div>
+                                <div id="grid" class="row filter-all">
                                     <div class="col-md-6 mb-5 project scratch">
                                         <img src="pacman.jpg" class="img-fluid mb-3"
                                         alt="Pacman game in Scratch: Pacman, pills and three ghosts, with the blocks that change the score and lives"
