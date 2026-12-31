@@ -188,3 +188,17 @@ body.dark {
 body.dark .navbar-toggler-icon {
     filter: invert(1);
 }
+
+/* contact form */
+.form-control {
+    background: var(--bg);
+    color: var(--text);
+    border: 1px dotted var(--line);
+    border-radius: 4px;
+}
+.form-control:focus {
+    background: var(--bg);
+    color: var(--text);
+    border-color: var(--orange);
+    box-shadow: 0 0 0 3px darkred
+}
